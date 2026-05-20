@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog Website</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Latest Blogs</h1>
+
+  <div class="filters">
+    <button onclick="filterBlogs('All')">All</button>
+    <button onclick="filterBlogs('Jobs')">Jobs</button>
+    <button onclick="filterBlogs('Results')">Results</button>
+    <button onclick="filterBlogs('Admit Card')">Admit Card</button>
+  </div>
+  
+  <div class="hero">
+    <img src="images/image.jpg" alt="blog image">
+  </div>
+
+  <div id="blog-container"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

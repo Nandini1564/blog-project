@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Admin Dashboard</h1>
+
+    <h2>Add New Blog</h2>
+
+    <input type="text" id="title" placeholder="Title">
+    <input type="text" id="category" placeholder="Category">
+    <input type="text" id="image" placeholder="Image URL">
+
+    <textarea id="content" placeholder="Content"></textarea>
+
+    <button id="mainBtn" onclick="addBlog()">Add Blog</button>
+
+    <hr>
+
+    <h2>All Blogs</h2>
+    <div id="blogs"></div>
+
+  </div>
+
+  <script src="admin.js"></script>
+
+</body>
+</html>

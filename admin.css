@@ -1,0 +1,85 @@
+/* General Page */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  margin: 0;
+  padding: 0;
+}
+
+/* Center container (login + dashboard) */
+.container, .login-box {
+  background: #ffffff;
+  width: 90%;
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Login box special */
+.login-box {
+  text-align: center;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 5px rgba(108,99,255,0.3);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #6c63ff, #4f46e5);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.02);
+  background: linear-gradient(135deg, #4f46e5, #6c63ff);
+}
+
+/* Blog cards */
+.blog-card {
+  background: #fff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Titles */
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+/* Container spacing */
+.container {
+  width: 60%;
+}
+
+/* Buttons spacing inside blog card */
+.blog-card button {
+  width: auto;
+  padding: 8px 12px;
+  margin-right: 5px;
+}
